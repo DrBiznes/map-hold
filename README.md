@@ -13,7 +13,7 @@ Linked Typewriter inputs held while Xaero's World Map is open, so your aircraft 
 
 - Minecraft 1.21.1, NeoForge 21.1+
 - Xaero's World Map
-- Create 6.x and/or Create Aeronautics (Simulated) 1.3.x — each patch only applies if its mod is installed
+- Create 6.x and Create Aeronautics 1.3.x
 
 Client only. Not needed on the server.
 
@@ -26,17 +26,3 @@ Client only. Not needed on the server.
 | `holdLinkedController` | `true` | Linked Controller + Lectern Controller |
 | `holdLinkedTypewriter` | `true` | Linked Typewriter |
 | `freezeScreens` | `["xaero.map.gui.*"]` | Screen class names, or package prefix ending in `*` |
-
-## Building
-
-```sh
-./gradlew build
-```
-
-Output: `build/libs/maphold-<version>.jar`. JDK 21.
-
-Releases: bump `mod_version` in `gradle.properties`, publish a GitHub release; the workflow attaches the jar.
-
-## License
-
-MIT

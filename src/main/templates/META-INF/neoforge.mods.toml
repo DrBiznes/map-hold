@@ -34,22 +34,22 @@ side = "CLIENT"
 
 [[dependencies."${mod_id}"]]
 modId = "create"
-type = "optional"
+type = "required"
 versionRange = "[6.0,)"
 ordering = "AFTER"
 side = "CLIENT"
 
 [[dependencies."${mod_id}"]]
 modId = "simulated"
-type = "optional"
+type = "required"
 versionRange = "[1.3,)"
 ordering = "AFTER"
 side = "CLIENT"
 
-# The map whose screens freeze input by default. Optional: freezeScreens in the config can name any screen.
+# The map whose screens freeze input by default.
 [[dependencies."${mod_id}"]]
 modId = "xaeroworldmap"
-type = "optional"
+type = "required"
 versionRange = "[1.0,)"
 ordering = "NONE"
 side = "CLIENT"

@@ -1,4 +1,4 @@
-# Builds Map Hold and attaches the jar to the GitHub release (and Modrinth / CurseForge once IDs are set).
+# Publishes Map Hold to Modrinth and CurseForge (and attaches the jar to the GitHub release).
 #
 # How to release:
 #   1. Bump mod_version in gradle.properties and commit.
@@ -19,8 +19,8 @@ permissions:
   contents: write
 
 env:
-  MODRINTH_ID: ""
-  CURSEFORGE_ID: ""
+  MODRINTH_ID: "z1zb2Tkt"
+  CURSEFORGE_ID: "1850174"
 
 jobs:
   publish:
@@ -59,4 +59,4 @@ jobs:
           dependencies: |
             xaeroworldmap(recommended){modrinth:xaeros-world-map}{curseforge:xaeros-world-map}
             create(optional){modrinth:create}{curseforge:create}
-            create-aeronautics(optional){modrinth:create-aeronautics}
+            create-aeronautics(optional){modrinth:create-aeronautics}#(ignore:curseforge)

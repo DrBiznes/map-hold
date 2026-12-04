@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.jamino.maphold.mixin",
+  "plugin": "me.jamino.maphold.mixin.MapHoldMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "KeyboardHandlerMixin",
+    "LinkedControllerClientHandlerMixin",
+    "LinkedTypewriterInteractionHandlerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

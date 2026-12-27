@@ -57,6 +57,7 @@ jobs:
           game-versions: 1.21.1
           java: 21
           dependencies: |
-            xaeroworldmap(required){modrinth:xaeros-world-map}{curseforge:xaeros-world-map}
+            xaeroworldmap(optional){modrinth:xaeros-world-map}{curseforge:xaeros-world-map}
+            diorama(optional){modrinth:diorama-map}{curseforge:diorama}
             create(required){modrinth:create}{curseforge:create}
             create-aeronautics(required){modrinth:create-aeronautics}#(ignore:curseforge)

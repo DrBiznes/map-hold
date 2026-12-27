@@ -46,10 +46,18 @@ versionRange = "[1.3,)"
 ordering = "AFTER"
 side = "CLIENT"
 
-# The map whose screens freeze input by default.
+# The maps whose screens freeze input by default. You need one of them, but mods.toml can't say
+# "either", so both are optional.
 [[dependencies."${mod_id}"]]
 modId = "xaeroworldmap"
-type = "required"
+type = "optional"
 versionRange = "[1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies."${mod_id}"]]
+modId = "diorama"
+type = "optional"
+versionRange = "[0.2,)"
 ordering = "NONE"
 side = "CLIENT"

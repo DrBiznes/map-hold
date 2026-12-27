@@ -6,6 +6,8 @@
   "maphold.configuration.holdLinkedController.tooltip": "Keep Linked Controller and Lectern Controller inputs held while the map is open.",
   "maphold.configuration.holdLinkedTypewriter": "Hold Linked Typewriter",
   "maphold.configuration.holdLinkedTypewriter.tooltip": "Keep the Linked Typewriter connected, with its keys held, while the map is open.",
+  "maphold.configuration.freezeDiorama": "Freeze on Diorama",
+  "maphold.configuration.freezeDiorama.tooltip": "Hold inputs while Diorama's map, waypoint or settings screens are open.",
   "maphold.configuration.freezeScreens": "Freeze Screens",
   "maphold.configuration.freezeScreens.tooltip": "Screen class names that hold inputs instead of releasing them. A name ending in * matches a whole package (e.g. xaero.map.gui.*)."
 }

@@ -8,6 +8,8 @@ import org.lwjgl.glfw.GLFW;
 
 /** Tracks whether a "freeze" screen (the world map) is open, and the ESC press that closes it. */
 public final class FreezeState {
+    private static final String DIORAMA_PACKAGE = "dev.diorama.";
+
     private static boolean wasFrozen;
 
     /** True while handling a raw key event that began while the map was open (the map may close mid-event). */
@@ -18,6 +20,7 @@ public final class FreezeState {
 
     public static boolean isFreezeScreen(Screen screen) {
         if (screen == null) return false;
+        if (MapHoldConfig.freezeDiorama() && screen.getClass().getName().startsWith(DIORAMA_PACKAGE)) return true;
         List<? extends String> patterns = MapHoldConfig.screens();
         for (Class<?> c = screen.getClass(); c != null && c != Screen.class && c != Object.class; c = c.getSuperclass()) {
             String name = c.getName();
